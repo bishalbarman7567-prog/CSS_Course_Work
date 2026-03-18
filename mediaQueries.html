@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries</title>
+    <style>
+        body{
+            background-color: rgb(106, 255, 0);
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+        h1{
+            font-size: 20px;
+            font-weight:bold;
+            color: blue;
+            margin-top: 20px;
+        }
+        p{
+            font-size: 15px;
+            color: black;
+            margin-top: 10px;
+        }
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        @media (max-width: 600px) {
+            h1{
+                font-size: 30px;
+                color: red;
+            }
+            p{
+                color: blue;
+                font-size: 30px;
+            }
+            button{
+                padding:none;
+                width: 20%;
+                padding: 8px;
+                background-color: chartreuse;
+            }
+        }
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body{
+                background-color: rgb(255, 0, 0);
+                font-family: cursive;
+            }
+            h1{
+                font-size: 32px;
+                color: green;
+            }
+            p{
+                color: rgb(133, 202, 54);
+                font-size: 20px;
+            }
+            button{
+                width: 25%;
+                padding: 10px;
+                background-color: rgb(145, 41, 193);
+                border: none;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Unlimited Movies,Shows & More</h1>
+    <p>Starts at Rs. 199/month. Cancel anytime.</p>
+    <button>Get Started</button>
+</body>
+</html>

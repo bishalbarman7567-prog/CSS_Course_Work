@@ -1,0 +1,80 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adding CSS in HTML </title>
+    <!-- <link rel="Website" href="Website.css"> -->
+
+    <link rel="stylesheet" href="Website.css">
+    <!-- Internal Linking -->
+    <style>
+        p{
+            color: rgb(137, 98, 26);
+        }
+        h1{
+            color: rgb(58, 167, 58);
+        }
+        /* CSS Class Selectors we Go with '.' */
+        .same-styling{
+            color:#0000cd ;
+        }
+        .btn{
+            color: rgb(213, 216, 213);
+        }
+        #btn{
+            color: #490a08;
+        }
+        *{
+            color: rgb(67, 82, 108);
+        }
+        body{
+            /* background-color: black; */
+            background-image: url("https://th.bing.com/th/id/R.ba768c7dedfee4c89f77f5e5f1cfe8ed?rik=NXWmjBVJBRafqA&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f04%2fDownload-free-landscape-wallpaper-HD.jpg&ehk=g5DO1%2fwpplYKYeRKt7kK%2bRTK3CEjLxabCIS0BGGFML4%3d&risl=&pid=ImgRaw&r=0");
+            background-size: cover ;
+        }
+
+        .division{
+            background-color: #b5e46f;
+        }
+        #home{
+            background-color: blueviolet;
+            height: 300px;
+            width: 300px;
+        }
+        #about{
+            background-color: rgb(82, 4, 4);
+            height: 250px;
+            width: 250px;
+        }
+        /* div overall body */
+        .container{
+            background-color:#f2e174 ;
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <center>
+    <section id="home">
+    
+    <!-- <h1 style="color:red;">Unlimited Movies ,Shows and more</h1> -->
+    <h1>Unlimited <span style="color: yellow;">Movies,Shows</span> and more</h1>
+    <div class="division">
+    <p class="same-styling">Start at Rs.149/- Cancle at anytime</p>
+    <p><strong> Ready to Watch</strong> Email email ro create or restart your membership </p>
+    </div>
+    <h6 class="same-styling"></h6>
+    <button id="btn" class="btn">Get Started</button>
+
+    </center>
+    </section>
+    <section id="about">
+    <h4>More Reasons To Join</h4>
+    <p>Download The Movies</p>
+    <p>Watch it anywhere with Network</p>
+    <button>Join Now</button>
+    </section>
+   
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition</title>
+    <style>
+        body{
+            background-color: rgb(255, 0, 0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container{
+            display: flex;
+            gap: 20px;
+        }
+        .translate, .rotate, .scale, .rotate-x, .skew{
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            transition: all 0.5s ease-in-out;
+        }
+        .translate:hover{
+            transform: translate(50px, 50px);
+        }
+        .rotate:hover{
+            transform: rotate(225deg);
+        }
+        .scale:hover{
+            transform: scale(1.5);
+        }
+        .rotate-x:hover{
+            transform: rotateX(45deg);
+        }
+        .skew:hover{
+            transform: skew(20deg, 20deg);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="translate"></div>
+        <div class="rotate"></div>
+        <div class="scale"></div>
+        <div class="rotate-x"></div>
+        <div class="skew"></div>   
+    </div>
+</body>
+</html>
